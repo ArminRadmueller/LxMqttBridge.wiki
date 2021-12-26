@@ -1,0 +1,3 @@
+# Welcome to the Loxone-MQTT Bridge (LxMqttBridge) wiki
+
+This project is currently in development and follows the realization of a standalone MQTT bridge optimized for Tasmota sockets with full integration into [Loxone smart home](https://www.loxone.com/). [Eclipse Mosquitto](https://mosquitto.org/) is used as the open source MQTT broker. The bridge and the broker are implemented as [Docker containers](https://www.docker.com/).
